@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "equinix-fabric": {
+      "command": "./scripts/mcp-wrapper.sh",
+      "args": [],
+      "env": {
+        "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  }
+}
